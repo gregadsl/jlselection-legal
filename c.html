@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Suivi de commande – JL Selection</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; background: #0d0d0d; color: #f2f2f2; text-align: center; }
+  main { max-width: 440px; margin: 0 auto; padding: 32px 20px; }
+  h1 { font-size: 1.45rem; margin: 0 0 6px; }
+  p { color: #b3b3b3; line-height: 1.5; }
+  .code { font-size: 2rem; font-weight: 800; letter-spacing: 4px; margin: 18px 0; color: #fff; }
+  .btn { display: block; background: #d71920; color: #fff; text-decoration: none; font-weight: 700; padding: 15px; border-radius: 12px; margin: 14px 0; font-size: 1.05rem; }
+  .btn.alt { background: #262626; }
+  .card { background: #1a1a1a; border-radius: 14px; padding: 18px; margin-top: 26px; text-align: left; }
+  .card h2 { font-size: 1rem; margin: 0 0 8px; color: #fff; }
+  ol { color: #b3b3b3; padding-left: 20px; line-height: 1.6; margin: 0; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Suivi de votre commande</h1>
+  <p>Moto JL Selection – Neufchâteau</p>
+  <div class="code" id="code">—</div>
+  <a class="btn" id="open" href="#">Ouvrir dans l’app JL Selection</a>
+  <p>L’app vous montre où en est votre commande (pièce, accessoire, équipement) et vous prévient dès qu’elle arrive au magasin.</p>
+
+  <div class="card">
+    <h2>Vous n’avez pas encore l’app ?</h2>
+    <a class="btn alt hidden" id="ios" href="#">Télécharger sur l’App Store</a>
+    <a class="btn alt hidden" id="android" href="#">Télécharger sur Google Play</a>
+    <ol>
+      <li>Installez l’app « JL Selection ».</li>
+      <li>Ouvrez l’onglet <strong>Garage</strong> puis <strong>Mes commandes</strong>.</li>
+      <li>Entrez le code ci-dessus et touchez « Suivre ».</li>
+    </ol>
+  </div>
+</main>
+<script>
+  // Liens des stores : à remplir quand l'app est publiée (laissés vides = boutons cachés).
+  var APP_STORE = '';
+  var PLAY_STORE = '';
+
+  var raw = (new URLSearchParams(location.search).get('c') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 8);
+  document.getElementById('code').textContent = raw.length === 8 ? raw.slice(0, 4) + '-' + raw.slice(4) : (raw || '—');
+
+  var path = 'commande/' + raw + '?suivre=1';
+  var android = /android/i.test(navigator.userAgent);
+  var open = document.getElementById('open');
+  if (!raw) open.classList.add('hidden');
+  // Android : lien « intent » (ouvre l'app, sinon revient sur cette page) ; iPhone : lien direct vers l'app.
+  open.href = android
+    ? 'intent://' + path + '#Intent;scheme=jlselection;package=com.gsevrin.jlselection;S.browser_fallback_url=' + encodeURIComponent(location.href) + ';end'
+    : 'jlselection://' + path;
+
+  if (APP_STORE && !android) { var i = document.getElementById('ios'); i.href = APP_STORE; i.classList.remove('hidden'); }
+  if (PLAY_STORE && android) { var a = document.getElementById('android'); a.href = PLAY_STORE; a.classList.remove('hidden'); }
+</script>
+</body>
+</html>
