@@ -14,7 +14,7 @@
 </head>
 <body>
 <h1>Politique de confidentialité</h1>
-<p class="muted">Application mobile « JL Selection » – dernière mise à jour : 16 décembre 2026</p>
+<p class="muted">Application mobile « JL Selection » – dernière mise à jour : 24 décembre 2026</p>
 
 <h2>1. Qui sommes-nous ?</h2>
 <p>L’application JL Selection est éditée et exploitée par <strong>Soum MX</strong>, indépendant,
@@ -56,22 +56,39 @@ pour informer ses clients de ses nouveautés, offres et vidéos.</p>
       <td>Les critères de recherche choisis (marque, catégorie, permis, prix, année, kilométrage, cylindrée) et le jeton
       de notification de l’appareil. Aucun nom, e-mail ou numéro de téléphone.</td>
       <td>Vous prévenir quand le garage met en vente une moto qui correspond à vos critères.</td></tr>
-  <tr><td>Clients qui envoient une demande (essai d’une moto, estimation de reprise)</td>
+  <tr><td>Clients qui envoient une demande (rendez-vous à l’atelier, essai d’une moto, estimation de reprise)</td>
       <td>Nom, numéro de téléphone, e-mail (facultatif), la moto concernée et les informations saisies (permis,
-      disponibilités, année, kilométrage, état, message), les photos jointes, et le jeton de notification de l’appareil.
+      disponibilités ou jours souhaités, interventions demandées, année, kilométrage, état, message), les photos jointes, et le jeton de notification de l’appareil.
       Vos coordonnées sont aussi mémorisées sur votre téléphone pour pré-remplir la demande suivante.</td>
-      <td>Permettre au garage de vous recontacter et de vous répondre (rendez-vous d’essai, estimation).</td></tr>
+      <td>Permettre au garage de vous recontacter et de vous répondre (rendez-vous, essai, estimation), et préparer le planning de l’atelier.</td></tr>
+  <tr><td>Clients qui essaient ou empruntent une moto du garage</td>
+      <td>Nom, adresse, téléphone, e-mail (facultatif), date de naissance (facultative), catégorie et numéro du permis de conduire
+      (aucune photo du permis), moto prêtée, plaque, kilométrage et état au départ et au retour, règles acceptées, date et signature
+      tracée au doigt sur l’appareil du garage.</td>
+      <td>Garder la preuve de l’accord sur les règles du prêt, retrouver le conducteur en cas d’accident ou d’infraction, et vous
+      remettre une copie (lien privé).</td></tr>
+  <tr><td>Clients qui attendent leur moto sur place</td>
+      <td>Votre nom (par exemple « M. Dupont ») ou un numéro, et la marque et le modèle de la moto, affichés sur le téléviseur de
+      l’espace d’attente du garage. Demandez au garage si vous préférez ne pas y apparaître.</td>
+      <td>Vous montrer que votre moto est prise en charge et vous prévenir quand elle est prête.</td></tr>
   <tr><td>Clients qui utilisent la carte de fidélité</td>
       <td>Un identifiant de carte (contenu dans le QR code), un numéro de carte, le nombre de tampons et l’historique des
-      passages (date, motif), le nom que vous communiquez au garage s’il le note, et le jeton de notification.</td>
-      <td>Gérer le programme de fidélité du garage et vous prévenir quand un tampon ou une récompense est ajouté.</td></tr>
+      passages (date, motif), le nom que vous communiquez au garage s’il le note, le jour et le mois de votre anniversaire si vous les
+      indiquez (jamais l’année), et le jeton de notification.</td>
+      <td>Gérer le programme de fidélité du garage et vous prévenir quand un tampon ou une récompense est ajouté ; vous offrir un avantage d’anniversaire.</td></tr>
   <tr><td>Clients qui s’inscrivent à un événement du garage</td>
       <td>Nom, numéro de téléphone, nombre de personnes, et le jeton de notification de l’appareil.
       Un rappel la veille est programmé sur votre téléphone.</td>
       <td>Organiser l’événement (liste des inscrits, nombre de places) et vous prévenir en cas de changement.</td></tr>
+  <tr><td>Personnes qui envoient un formulaire dans l’app</td>
+      <td>Contrôle anti-robot de Cloudflare (Turnstile), qui traite des données techniques de l’appareil dont l’adresse IP, et une
+      empreinte non lisible de l’adresse IP conservée 24 heures sur notre serveur.</td>
+      <td>Bloquer les envois automatiques et les abus.</td></tr>
   <tr><td>Personnel du garage</td>
-      <td>Adresse e-mail et mot de passe (chiffré) du compte « Espace garage ».</td>
-      <td>Permettre au garage de publier dans l’app.</td></tr>
+      <td>Nom, adresse e-mail et mot de passe (chiffré) du compte « Espace garage », fonctions et droits, jeton de notification,
+      numéro de téléphone si le garage l’indique, demandes de congé et absences avec leur type (une maladie est notée sans aucune
+      information médicale), auteur des notes d’atelier et historique des actions, connexions et erreurs.</td>
+      <td>Donner accès aux outils du garage, organiser le travail et les congés, assurer la sécurité et corriger les pannes.</td></tr>
   <tr><td>Page Facebook / compte Instagram du garage (si le garage les connecte)</td>
       <td>Identifiant et nom de la page, nom du compte Instagram professionnel relié, jeton d’accès délivré par Meta,
       et les publications <strong>publiques</strong> de la page (vidéos, textes, images d’aperçu, liens, dates).</td>
@@ -99,21 +116,26 @@ pour informer ses clients de ses nouveautés, offres et vidéos.</p>
       retrait ou son annulation (suppression automatique, jetons de notification associés compris).</li>
   <li>Alerte occasion : jusqu’à ce que vous la supprimiez dans l’app (« Mes alertes »), ou dès que votre appareil
       n’accepte plus les notifications.</li>
-  <li>Demandes (essai, estimation) et photos jointes : supprimées par le garage une fois traitées, et au plus tard
+  <li>Accord signé pour l’essai ou le prêt d’une moto : <strong>12 mois</strong> après la signature, une fois la moto rendue
+      (suppression automatique ; le garage peut régler cette durée entre 1 et 60 mois).</li>
+  <li>Écran d’attente : le nom disparaît quand la moto est rendue, et au plus tard le lendemain.</li>
+  <li>Demandes (rendez-vous, essai, estimation) et photos jointes : supprimées par le garage une fois traitées, et au plus tard
       automatiquement <strong>6 mois</strong> après leur clôture (1 an maximum dans tous les cas).</li>
   <li>Inscriptions aux événements : supprimées avec l’événement, et au plus tard automatiquement <strong>6 mois</strong>
       après la date de l’événement. Vous pouvez annuler votre inscription à tout moment dans l’app.</li>
   <li>Statistiques anonymes : supprimées automatiquement après <strong>13 mois</strong>.</li>
-  <li>Carte de fidélité : tant qu’elle est utilisée ; une carte jamais utilisée est supprimée automatiquement après 1 an.</li>
+  <li>Carte de fidélité : tant qu’elle est utilisée ; une carte jamais utilisée et sans anniversaire enregistré est supprimée automatiquement après 1 an.</li>
   <li>Motos enregistrées dans « Ma moto » : sur votre téléphone uniquement ; supprimées avec l’app ou depuis l’app.</li>
-  <li>Compte du personnel : tant que la personne travaille avec le garage.</li>
+  <li>Compte et fiche du personnel : tant que la personne travaille avec le garage, puis jusqu’à leur suppression par le garage.
+      Historique des actions et des connexions : <strong>1 an</strong> ; erreurs techniques : 90 jours.</li>
   <li>Jeton d’accès Meta : supprimé immédiatement à la déconnexion de la page.</li>
   <li>Publications importées : tant que le garage souhaite les afficher ; le garage peut les supprimer à tout moment.</li>
 </ul>
 
 <h2>5. Hébergement et sous-traitants</h2>
 <p>Les données sont hébergées par Supabase (base de données et serveur). Les notifications passent par les services
-d’Expo, Google (Firebase Cloud Messaging) et Apple (APNs). Les photos des occasions et des réparations sont stockées
+d’Expo, Google (Firebase Cloud Messaging) et Apple (APNs). Le site et la version web sont hébergés par Expo. Le contrôle
+anti-robot des formulaires est fourni par Cloudflare. Les photos des occasions et des réparations sont stockées
 chez Supabase ; les photos jointes à une demande d’estimation sont stockées dans un espace privé, accessible uniquement
 au garage. Les vidéos restent hébergées par Facebook / Instagram.</p>
 
